@@ -21,6 +21,10 @@
   background-color: #fff;
   border-radius: 0 0 4px 4px;
   width: calc((100% - 24px * 3) / 4);
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
 }
 
 .team-subtitle {
@@ -48,7 +52,6 @@
 .team-socials-list {
   display: flex;
   gap: 24px;
-  margin-top: 8px;
 }
 
 .team-icon-link {
